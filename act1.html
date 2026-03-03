@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position</title>
+
+    <style>
+        .box{
+            width: 120px;
+            height: 120px;
+            background-color: lightgreen;
+            display: flex;
+            justify-content: center;
+            align-items:center;
+            font-weight: bold;
+            font-family: Helvetica;
+            border: 1px solid;
+        }
+
+
+        .parent{
+            position: relative;
+            height: 400px;
+            width: 600px;
+            border: 1px solid;
+        }
+
+        .absolute{
+            position: absolute;
+            transform: translate(-50%, -50%);
+            left: 50%;
+            top: 50%;
+            background-color: red;
+        }
+
+        .relative{
+            position: relative;
+            top: 50px;
+            left: 50px;
+        }
+
+        .spacer{
+            height: 2000px;
+            width: 8000px;
+        }
+
+        .fixed {
+            background-color: lightcoral;
+            height: 100px;
+            width: 100px;
+            position:fixed;
+            top:20px;
+            right:20px;
+            border-radius: 50%;
+            border: 3px solid coral;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+       .sticky{
+            background-color: magenta;
+            position: sticky;
+            top:100px;
+            padding:1rem;
+            height: 50px;
+            max-width: fit-content;
+            border: 3px solid;
+        }
+
+        .static{
+            background-color: black;
+            color: white;
+            position: static;
+            top:100px;
+            left:100px;  
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="box static">Static</div>
+    <div class="fixed">Fixed Position</div>
+    <div class="box relative">Relative</div>
+
+    <div class="spacer"></div>
+
+
+    <div class="parent">
+        <div class="box absolute"></div>
+    </div>
+
+    <div class="sticky">I will stick to this position only.</div>
+
+    <div class="spacer"></div>
+</body>
+</html>
